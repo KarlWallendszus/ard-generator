@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-21T08:28:46.235712Z",
+  "_captured_run_id": "r_7ee2bfd163284ae18acbe02b91ec0943",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.advs (8 rows, 3 columns).",
+    "NOTE: Wrote work.ard_out (2 rows, 5 columns).",
+    "NOTE: PROC SORT data=work.advs",
+    "NOTE: Wrote work.advs (8 rows, 3 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-21T08:28:46.234613Z",
+  "_captured_run_id": "r_d2793ac974e64fd6b43a4d01e74ee977",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.dsbase (3 rows, 3 columns).",
+    "NOTE: Wrote work.dsnew (2 rows, 4 columns).",
+    "NOTE: PROC CONTENTS data=work.dsbase",
+    "NOTE: PROC CONTENTS: OUT=contbase created with 3 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

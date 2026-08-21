@@ -1,0 +1,32 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.advs
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote work.advs (8 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.ard_out
+
+
+NOTE: Wrote work.ard_out (2 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=work.advs
+
+NOTE: Read 8 rows from work.advs.
+NOTE: Wrote work.advs (8 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset rawres has 2 observations and 11 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SQL 
+
+NOTE: 2 row(s) updated in work.ard_out.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=work.ard_out
+
+NOTE: PROC PRINT completed: 2 observations printed, 5 variables
