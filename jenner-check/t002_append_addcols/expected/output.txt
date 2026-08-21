@@ -1,0 +1,46 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.dsbase
+Observations:  3
+Variables:     3
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  -----
+  1  usubjid   Char     11          
+  2  value      Num      8          
+  3  visit     Char     10          
+
+-------------------------------------------------------------------------------
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.dsnew
+Observations:  2
+Variables:     4
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  -----
+  1  severity  Char      8          
+  2  usubjid   Char     11          
+  3  value      Num      8          
+  4  visit     Char     10          
+
+-------------------------------------------------------------------------------
+
+                     dsbase after append_addcols (SEVERITY column added and back-filled as missing)
+
+  Obs   usubjid   visit  value  severity
+    1  SUBJ-001  Visit1   12.5
+    2  SUBJ-002  Visit1    9.8
+    3  SUBJ-003  Visit1   14.1
+    4  SUBJ-004  Visit2   11.3  MILD
+    5  SUBJ-005  Visit2   22.7  SEVERE
+

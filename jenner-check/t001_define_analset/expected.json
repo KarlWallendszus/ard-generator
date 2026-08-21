@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-21T08:28:46.233742Z",
+  "_captured_run_id": "r_2336c6132e3f4e699a8f9e8a971f1bce",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote mdlib.analysissets (1 rows, 4 columns).",
+    "NOTE: Wrote mdlib.expressions (1 rows, 2 columns).",
+    "NOTE: Wrote datalib.adsl (8 rows, 2 columns).",
+    "NOTE: PROC SQL"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

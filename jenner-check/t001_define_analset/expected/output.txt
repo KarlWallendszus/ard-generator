@@ -1,0 +1,14 @@
+                                             Safety population (age >= 18)
+
+  Obs   usubjid  AGE
+    1  SUBJ-001   45
+    2  SUBJ-002   62
+    3  SUBJ-004   29
+    4  SUBJ-006   71
+    5  SUBJ-007   33
+
+                                             Safety population (age >= 18)
+
+n_in_analysis_set
+-----------------
+                5

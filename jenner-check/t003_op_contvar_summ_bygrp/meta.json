@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_op_contvar_summ_bygrp",
+  "source_file": "macros/source/op_contvar_summ_bygrp.sas",
+  "source_blob_sha": "9fdc4239e99758bcc2d88af180f527673a06492d",
+  "source_commit": "a639796862dc8b9e5c01d47d34b3da9787a03d5c",
+  "notes": "op_contvar_summ_bygrp computes PROC MEANS summary statistics for a continuous analysis variable grouped by a data-grouping variable, then writes the chosen statistic (mean, here) back into an outline Analysis Results Dataset via a correlated PROC SQL UPDATE; called here with a mock 8-subject baseline-weight-by-treatment-group dataset and a 2-row outline ARD."
+}

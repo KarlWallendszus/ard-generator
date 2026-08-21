@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_append_addcols",
+  "source_file": "macros/source/append_addcols.sas",
+  "source_blob_sha": "2c4f5c322e9f3ca785a4ea6fa2f7def224dcf6c3",
+  "source_commit": "a639796862dc8b9e5c01d47d34b3da9787a03d5c",
+  "notes": "append_addcols appends a 'new' dataset onto a 'base' dataset, widening the base dataset via PROC CONTENTS/SQL to add any columns present only in the new dataset before PROC APPEND; called here with two small mock per-visit datasets where the second introduces a SEVERITY column absent from the first."
+}

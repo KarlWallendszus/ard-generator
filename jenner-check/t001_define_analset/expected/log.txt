@@ -1,0 +1,47 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library MDLIB uses 1 concatenated paths.
+NOTE: Library DATALIB uses 1 concatenated paths.
+NOTE: DATA mdlib.analysissets
+
+
+NOTE: Wrote mdlib.analysissets (1 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA mdlib.expressions
+
+
+NOTE: Wrote mdlib.expressions (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA datalib.adsl
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote datalib.adsl (8 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable ANALSETLABEL = Safety population                                                                                                                                                                                       
+NOTE: Macro variable DSCOND = ADSL    
+NOTE: Macro variable CONDVAR = AGE     
+NOTE: Macro variable CONDSTR = age >= 18                                                                                                                                                                                               
+NOTE: PROC SQL statement used.
+NOTE: DATA analset
+
+
+NOTE: Read 5 rows from datalib.ADSL.
+NOTE: Wrote analset (5 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=analset
+
+NOTE: PROC PRINT completed: 5 observations printed, 2 variables
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.

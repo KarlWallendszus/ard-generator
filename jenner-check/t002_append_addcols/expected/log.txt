@@ -1,0 +1,88 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.dsbase
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote work.dsbase (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.dsnew
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote work.dsnew (2 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=work.dsbase
+
+NOTE: PROC CONTENTS: OUT=contbase created with 3 variables
+NOTE: PROC CONTENTS completed: 3 observations, 3 variables
+NOTE: PROC CONTENTS data=work.dsnew
+
+NOTE: PROC CONTENTS: OUT=contnew created with 4 variables
+NOTE: PROC CONTENTS completed: 2 observations, 4 variables
+NOTE: PROC SORT data=contbase
+
+NOTE: Read 3 rows from contbase.
+NOTE: Wrote contbase (3 rows, 41 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=contnew
+
+NOTE: Read 4 rows from contnew.
+NOTE: Wrote contnew (4 rows, 41 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable NNEWVARS =        1
+NOTE: Macro variable NEWVARS = severity
+NOTE: Macro variable NEWVARTYPES = 2
+NOTE: Macro variable NEWVARLENS = 8
+NOTE: Macro variable VARLIST = usubjid visit value severity
+NOTE: PROC SQL statement used.
+NOTE: DATA dswork
+
+
+NOTE: Read 3 rows from work.dsbase.
+NOTE: Wrote dswork (3 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC APPEND base=dswork data=work.dsnew
+
+NOTE: Appended 2 rows.
+NOTE: DATA work.dsbase
+
+
+NOTE: Read 5 rows from dswork.
+NOTE: Wrote work.dsbase (5 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC DATASETS library=WORK
+
+NOTE: 
+                       Directory
+
+       Libref             WORK
+       Engine             AVRO
+       Physical Name      /tmp/work/r_d2793ac974e64fd6b43a4d01e74ee977/work/d7d5a829-f17f-431c-821f-27666728f3c2
+
+       #    Name                             Member Type
+       ----------------------------------------------------
+       1    CONTBASE                         DATA
+       2    CONTNEW                          DATA
+       3    DSBASE                           DATA
+       4    DSNEW                            DATA
+       5    DSWORK                           DATA
+
+NOTE: Deleting CONTBASE (memtype=DATA).
+NOTE: Deleting CONTNEW (memtype=DATA).
+NOTE: Deleting DSWORK (memtype=DATA).
+NOTE: 3 dataset(s) deleted.
+NOTE: PROC PRINT data=work.dsbase
+
+NOTE: PROC PRINT completed: 5 observations printed, 4 variables

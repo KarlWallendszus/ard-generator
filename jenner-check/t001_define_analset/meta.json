@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_define_analset",
+  "source_file": "macros/source/define_analset.sas",
+  "source_blob_sha": "4f638aefe676790ed0f6b178b86f9c569859c974",
+  "source_commit": "a639796862dc8b9e5c01d47d34b3da9787a03d5c",
+  "notes": "define_analset builds a working analysis-set dataset by joining ARS-style analysisSets/expressions metadata and filtering a data-library dataset by the resulting condition string; called here with a mock analysissets/expressions pair (safety population, age >= 18) and an 8-row mock ADSL, matching the shape the project's own macros/test/ suite uses."
+}
